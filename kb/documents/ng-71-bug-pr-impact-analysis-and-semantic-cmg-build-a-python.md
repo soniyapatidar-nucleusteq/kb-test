@@ -9,7 +9,7 @@ resource: null
 tags:
 - document
 - jira
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # NG-71: BUG: PR impact analysis and semantic CMG build a Python-only graph, so Java and JS repos return no impact

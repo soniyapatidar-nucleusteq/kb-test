@@ -6,12 +6,16 @@ description: function lowStock, defined in inventory-service/src/main/java/com/e
 resource: inventory-service/src/main/java/com/example/inventory/StockService.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # lowStock
 
 function lowStock, defined in inventory-service/src/main/java/com/example/inventory/StockService.java. Connected to reserve, getQuantity, getName and 2 other(s).
+
+## Log lines this code writes
+
+- PRINT `low stock: {} has {} left (reorder at {})` (line 61)
 
 ## Connections
 

@@ -6,12 +6,16 @@ description: function failed, defined in order-service/src/main/java/com/example
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutController.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # failed
 
 function failed, defined in order-service/src/main/java/com/example/order/checkout/CheckoutController.java. Connected to error, CheckoutController, com.example.order.checkout.
+
+## Log lines this code writes
+
+- ERROR `{} {} failed` (line 73)
 
 ## Connections
 

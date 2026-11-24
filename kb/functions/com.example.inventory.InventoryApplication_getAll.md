@@ -6,12 +6,17 @@ description: function getAll, defined in inventory-service/src/main/java/com/exa
 resource: inventory-service/src/main/java/com/example/inventory/InventoryApplication.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # getAll
 
 function getAll, defined in inventory-service/src/main/java/com/example/inventory/InventoryApplication.java. Connected to ItemRepository, InventoryApplication, com.example.inventory and 1 other(s).
+
+## Log lines this code writes
+
+- INFO `GET /api/items succeeded: returned {} items` (line 61)
+- ERROR `GET /api/items failed: {}` (line 64)
 
 ## Connections
 

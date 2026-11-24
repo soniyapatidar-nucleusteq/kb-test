@@ -6,7 +6,7 @@ description: function checkout, defined in order-service/src/main/java/com/examp
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutController.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # checkout

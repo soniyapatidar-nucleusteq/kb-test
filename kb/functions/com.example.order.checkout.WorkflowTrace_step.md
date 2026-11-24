@@ -6,12 +6,16 @@ description: function step, defined in order-service/src/main/java/com/example/o
 resource: order-service/src/main/java/com/example/order/checkout/WorkflowTrace.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # step
 
 function step, defined in order-service/src/main/java/com/example/order/checkout/WorkflowTrace.java. Connected to run, caller, WorkflowTrace and 1 other(s).
+
+## Log lines this code writes
+
+- INFO `{} step={} checkout={} outcome={}` (line 26)
 
 ## Connections
 

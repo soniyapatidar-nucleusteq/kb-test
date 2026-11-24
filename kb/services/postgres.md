@@ -7,7 +7,7 @@ description: Postgres is the persistence layer for orgs, projects, CMG graphs an
 resource: null
 tags:
 - database
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # postgres
@@ -30,5 +30,4 @@ high in most RCA traces. Connection exhaustion is the dominant failure mode.
 
 ## Connections
 
-- [[services/inventory-service|inventory-service]] — depends_on, incoming
-- [[services/order-service|order-service]] — depends_on, incoming
+- [[services/pgbouncer|pgbouncer]] — depends_on, incoming

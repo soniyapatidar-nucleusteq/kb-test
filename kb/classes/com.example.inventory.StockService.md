@@ -6,7 +6,7 @@ description: class StockService, defined in inventory-service/src/main/java/com/
 resource: inventory-service/src/main/java/com/example/inventory/StockService.java
 tags:
 - class
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # StockService

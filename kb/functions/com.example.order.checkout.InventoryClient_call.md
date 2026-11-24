@@ -6,12 +6,16 @@ description: function call, defined in order-service/src/main/java/com/example/o
 resource: order-service/src/main/java/com/example/order/checkout/InventoryClient.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # call
 
 function call, defined in order-service/src/main/java/com/example/order/checkout/InventoryClient.java. Connected to reserve, getItem, release and 4 other(s).
+
+## Log lines this code writes
+
+- WARN `Inventory {} of item {} did not go through (attempt {}/{}): {}` (line 79)
 
 ## Connections
 

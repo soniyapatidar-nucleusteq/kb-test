@@ -2,16 +2,16 @@
 type: MODULE
 title: com.example.inventory
 description: module com.example.inventory. Connected to InsufficientStockException,
-  getItemId, getRequested and 68 other(s).
+  getItemId, getRequested and 67 other(s).
 resource: null
 tags:
 - module
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # com.example.inventory
 
-module com.example.inventory. Connected to InsufficientStockException, getItemId, getRequested and 68 other(s).
+module com.example.inventory. Connected to InsufficientStockException, getItemId, getRequested and 67 other(s).
 
 ## Connections
 
@@ -66,4 +66,4 @@ module com.example.inventory. Connected to InsufficientStockException, getItemId
 - [[functions/com.example.inventory.StockReconciliation_start|com.example.inventory.StockReconciliation_start]] — defined_in, incoming
 - [[functions/com.example.inventory.StockReconciliation_cancel|com.example.inventory.StockReconciliation_cancel]] — defined_in, incoming
 
-_21 further connection(s) not listed._
+_20 further connection(s) not listed._

@@ -6,7 +6,7 @@ description: function getAt, defined in inventory-service/src/main/java/com/exam
 resource: inventory-service/src/main/java/com/example/inventory/StockMovement.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # getAt

@@ -2,19 +2,19 @@
 type: CLASS
 title: Summary
 description: class Summary, defined in order-service/src/main/java/com/example/order/checkout/CustomerSummary.java.
-  Connected to of, com.example.order.checkout, order-service.
+  Connected to order-service, of, com.example.order.checkout.
 resource: order-service/src/main/java/com/example/order/checkout/CustomerSummary.java
 tags:
 - class
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # Summary
 
-class Summary, defined in order-service/src/main/java/com/example/order/checkout/CustomerSummary.java. Connected to of, com.example.order.checkout, order-service.
+class Summary, defined in order-service/src/main/java/com/example/order/checkout/CustomerSummary.java. Connected to order-service, of, com.example.order.checkout.
 
 ## Connections
 
+- [[services/order-service|order-service]] — depends_on, incoming
 - [[functions/com.example.order.checkout.CustomerSummary_of|com.example.order.checkout.CustomerSummary_of]] — calls, incoming
 - [[modules/com.example.order.checkout|com.example.order.checkout]] — defined_in, outgoing
-- [[services/order-service|order-service]] — depends_on, incoming

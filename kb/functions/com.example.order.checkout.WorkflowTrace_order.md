@@ -6,12 +6,16 @@ description: function order, defined in order-service/src/main/java/com/example/
 resource: order-service/src/main/java/com/example/order/checkout/WorkflowTrace.java
 tags:
 - function
-timestamp: '2026-11-20T11:54:14.719910'
+timestamp: '2026-11-24T05:59:36.530459'
 ---
 
 # order
 
 function order, defined in order-service/src/main/java/com/example/order/checkout/WorkflowTrace.java. Connected to create, delete, caller and 2 other(s).
+
+## Log lines this code writes
+
+- INFO `{} {} order={} units={} outcome={}` (line 31)
 
 ## Connections
 

@@ -1,6 +1,6 @@
 # Node index
 
-OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
+OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 
 | Node id | Document |
 |---|---|
@@ -50,11 +50,13 @@ OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
 | `class:com.example.order.checkout.WorkflowTrace` | [classes/com.example.order.checkout.WorkflowTrace.md](classes/com.example.order.checkout.WorkflowTrace.md) |
 | `container:inventory-service` | [containers/inventory-service.md](containers/inventory-service.md) |
 | `container:order-service` | [containers/order-service.md](containers/order-service.md) |
+| `container:pgbouncer` | [containers/pgbouncer.md](containers/pgbouncer.md) |
 | `container:postgres` | [containers/postgres.md](containers/postgres.md) |
-| `database:postgresql://postgres:5432/shop` | [nodes/database_postgresql___postgres_5432_shop.md](nodes/database_postgresql___postgres_5432_shop.md) |
+| `database:postgresql://pgbouncer:6432/shop` | [nodes/database_postgresql___pgbouncer_6432_shop.md](nodes/database_postgresql___pgbouncer_6432_shop.md) |
 | `document:072c8e1f-c967-48c1-999f-08193b61a988` | [documents/pricing-requirements-md.md](documents/pricing-requirements-md.md) |
 | `document:0d96b88d-9a29-441b-b03c-1424d44a50cb` | [documents/ng-94-nucleusteq-graph-personas-and-dashboard-kpis-design.md](documents/ng-94-nucleusteq-graph-personas-and-dashboard-kpis-design.md) |
 | `document:0ea7b3cd-94d2-4128-b4b7-ccef71fea542` | [documents/ng-29-opentelemetry-span-to-kafka-bridge-auto-feed-otel-trac.md](documents/ng-29-opentelemetry-span-to-kafka-bridge-auto-feed-otel-trac.md) |
+| `document:0efb054a-e778-4082-ae5f-543edc95ad43` | [documents/ng-97-rca-and-blast-radius.md](documents/ng-97-rca-and-blast-radius.md) |
 | `document:0f61bba1-8ed9-4254-976a-0f98e7db5a45` | [documents/ng-95-v4-of-the-onboarding-and-kpi-wireframes-and-doc-review.md](documents/ng-95-v4-of-the-onboarding-and-kpi-wireframes-and-doc-review.md) |
 | `document:1202c6f4-73c2-4b70-a64f-c344aa77b8e5` | [documents/ng-12-add-6-step-forecast-sparkline-visualization-to-project.md](documents/ng-12-add-6-step-forecast-sparkline-visualization-to-project.md) |
 | `document:12fdeb51-73c6-4d37-afa0-21d658ee75a3` | [documents/ng-80-log-lines-in-batches-to-keep-up-under-load.md](documents/ng-80-log-lines-in-batches-to-keep-up-under-load.md) |
@@ -98,7 +100,9 @@ OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
 | `document:a3876df7-a9ff-4665-b160-4aaf985fde9c` | [documents/ng-24-per-edge-weight-inspector-show-signal-source-breakdown.md](documents/ng-24-per-edge-weight-inspector-show-signal-source-breakdown.md) |
 | `document:a454af5f-3709-43b0-b67c-a31c53907a34` | [documents/ng-33-cross-tenant-namespace-isolation-integration-test.md](documents/ng-33-cross-tenant-namespace-isolation-integration-test.md) |
 | `document:b46bade2-d598-498e-a7c3-4893b508baa6` | [documents/ng-82-data-pipelines-judge-health-from-runs-not-log-activity.md](documents/ng-82-data-pipelines-judge-health-from-runs-not-log-activity.md) |
+| `document:b56a0510-2c27-4615-b7e6-a16e9c5b7130` | [documents/ng-96-knowledge-and-context.md](documents/ng-96-knowledge-and-context.md) |
 | `document:bea5d4e4-a8e8-42f0-93eb-caccb3385b23` | [documents/ng-91-knowledge-graph-screen-one-consistent-view-incident-co.md](documents/ng-91-knowledge-graph-screen-one-consistent-view-incident-co.md) |
+| `document:c7afb5da-acf5-45c1-b1a7-89fae30a0215` | [documents/zz-restart-the-pricing-engine.md](documents/zz-restart-the-pricing-engine.md) |
 | `document:c9c639ec-3d91-4bec-b42b-674df7d8fc40` | [documents/ng-62-bug-java-js-parsers-never-run-when-a-repo-has-a-docker.md](documents/ng-62-bug-java-js-parsers-never-run-when-a-repo-has-a-docker.md) |
 | `document:cf2d6acd-7f76-4266-8756-d1144b6c4a7a` | [documents/ng-89-collect-real-application-logs-into-the-platform.md](documents/ng-89-collect-real-application-logs-into-the-platform.md) |
 | `document:d4efcf35-48cc-4a71-9443-35a79ed99d5d` | [documents/release-1-4-0.md](documents/release-1-4-0.md) |
@@ -184,7 +188,6 @@ OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
 | `func:com.example.inventory.StockReconciliation:cancel` | [functions/com.example.inventory.StockReconciliation_cancel.md](functions/com.example.inventory.StockReconciliation_cancel.md) |
 | `func:com.example.inventory.StockReconciliation:checkAll` | [functions/com.example.inventory.StockReconciliation_checkAll.md](functions/com.example.inventory.StockReconciliation_checkAll.md) |
 | `func:com.example.inventory.StockReconciliation:coordinate` | [functions/com.example.inventory.StockReconciliation_coordinate.md](functions/com.example.inventory.StockReconciliation_coordinate.md) |
-| `func:com.example.inventory.StockReconciliation:lookupFailed` | [functions/com.example.inventory.StockReconciliation_lookupFailed.md](functions/com.example.inventory.StockReconciliation_lookupFailed.md) |
 | `func:com.example.inventory.StockReconciliation:start` | [functions/com.example.inventory.StockReconciliation_start.md](functions/com.example.inventory.StockReconciliation_start.md) |
 | `func:com.example.inventory.StockReconciliation:status` | [functions/com.example.inventory.StockReconciliation_status.md](functions/com.example.inventory.StockReconciliation_status.md) |
 | `func:com.example.inventory.StockService:lowStock` | [functions/com.example.inventory.StockService_lowStock.md](functions/com.example.inventory.StockService_lowStock.md) |
@@ -270,6 +273,21 @@ OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
 | `func:com.example.order.checkout.WorkflowTrace:location` | [functions/com.example.order.checkout.WorkflowTrace_location.md](functions/com.example.order.checkout.WorkflowTrace_location.md) |
 | `func:com.example.order.checkout.WorkflowTrace:order` | [functions/com.example.order.checkout.WorkflowTrace_order.md](functions/com.example.order.checkout.WorkflowTrace_order.md) |
 | `func:com.example.order.checkout.WorkflowTrace:step` | [functions/com.example.order.checkout.WorkflowTrace_step.md](functions/com.example.order.checkout.WorkflowTrace_step.md) |
+| `inc-1664905ac913af90` | [incidents/database-i-o-failure-during-sql-execution-i-o-error.md](incidents/database-i-o-failure-during-sql-execution-i-o-error.md) |
+| `inc-22adeaacc952648c` | [incidents/not-found.md](incidents/not-found.md) |
+| `inc-3374d46efdf1dbf2` | [incidents/slip-5-held-due-to-missing-bin-location-for-desk-lamp-data-i.md](incidents/slip-5-held-due-to-missing-bin-location-for-desk-lamp-data-i.md) |
+| `inc-394f9180d30d5aeb` | [incidents/pool-or-limit-exhausted-ec584037.md](incidents/pool-or-limit-exhausted-ec584037.md) |
+| `inc-4633e6a9088c6aef` | [incidents/jdbc-pool-acquisition-interrupted-connectionpool.md](incidents/jdbc-pool-acquisition-interrupted-connectionpool.md) |
+| `inc-6d34b44fa876ae9e` | [incidents/failure.md](incidents/failure.md) |
+| `inc-6f6e5ea14a8df8f8` | [incidents/psql-exception-ca1e0641.md](incidents/psql-exception-ca1e0641.md) |
+| `inc-769969ceff45cd79` | [incidents/sql-backend-i-o-error-connection-failure.md](incidents/sql-backend-i-o-error-connection-failure.md) |
+| `inc-7c6ea1c5e9ae6c52` | [incidents/i-o-error-sending-to-backend-sql-i-o-failure.md](incidents/i-o-error-sending-to-backend-sql-i-o-failure.md) |
+| `inc-85516b99dfe864b5` | [incidents/invalid-input.md](incidents/invalid-input.md) |
+| `inc-8db451ef4e6467d4` | [incidents/failure-659a285b.md](incidents/failure-659a285b.md) |
+| `inc-915e7c7040c86d86` | [incidents/jdbc-i-o-error-sending-to-backend-connection-failure.md](incidents/jdbc-i-o-error-sending-to-backend-connection-failure.md) |
+| `inc-b806979b9dee3498` | [incidents/database-connection-closed-sqlexception.md](incidents/database-connection-closed-sqlexception.md) |
+| `inc-d5e217538e26dffa` | [incidents/psql-exception.md](incidents/psql-exception.md) |
+| `inc-e4740775174ca0c7` | [incidents/pool-or-limit-exhausted.md](incidents/pool-or-limit-exhausted.md) |
 | `module:com.example.inventory` | [modules/com.example.inventory.md](modules/com.example.inventory.md) |
 | `module:com.example.order` | [modules/com.example.order.md](modules/com.example.order.md) |
 | `module:com.example.order.checkout` | [modules/com.example.order.checkout.md](modules/com.example.order.checkout.md) |
@@ -280,6 +298,9 @@ OKF v0.1, generated 2026-11-20T11:54:14.719910. 279 node(s).
 | `module:maven:org.springframework.boot:spring-boot-starter-actuator` | [modules/maven_org.springframework.boot_spring-boot-starter-actuator.md](modules/maven_org.springframework.boot_spring-boot-starter-actuator.md) |
 | `module:maven:org.springframework.boot:spring-boot-starter-data-jpa` | [modules/maven_org.springframework.boot_spring-boot-starter-data-jpa.md](modules/maven_org.springframework.boot_spring-boot-starter-data-jpa.md) |
 | `module:maven:org.springframework.boot:spring-boot-starter-web` | [modules/maven_org.springframework.boot_spring-boot-starter-web.md](modules/maven_org.springframework.boot_spring-boot-starter-web.md) |
+| `runbook:link:029a0cbe5ca9cab2` | [runbooks/zz-order-service-recovery.md](runbooks/zz-order-service-recovery.md) |
+| `runbook:upload:db6441f30b7bc2cc` | [runbooks/zz-restart-the-pricing-engine.md](runbooks/zz-restart-the-pricing-engine.md) |
 | `service:inventory-service` | [services/inventory-service.md](services/inventory-service.md) |
 | `service:order-service` | [services/order-service.md](services/order-service.md) |
+| `service:pgbouncer` | [services/pgbouncer.md](services/pgbouncer.md) |
 | `service:postgres` | [services/postgres.md](services/postgres.md) |
