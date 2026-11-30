@@ -9,7 +9,7 @@ resource: null
 tags:
 - document
 - jira
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # NG-62: BUG : Java/JS parsers never run when a repo has a docker-compose.yml — graph builds with zero code nodes

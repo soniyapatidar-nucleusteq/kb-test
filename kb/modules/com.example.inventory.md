@@ -1,20 +1,22 @@
 ---
 type: MODULE
 title: com.example.inventory
-description: module com.example.inventory. Connected to InsufficientStockException,
-  getItemId, getRequested and 67 other(s).
+description: module com.example.inventory. Connected to CallTrackerAspect, afterFunction,
+  InsufficientStockException and 69 other(s).
 resource: null
 tags:
 - module
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # com.example.inventory
 
-module com.example.inventory. Connected to InsufficientStockException, getItemId, getRequested and 67 other(s).
+module com.example.inventory. Connected to CallTrackerAspect, afterFunction, InsufficientStockException and 69 other(s).
 
 ## Connections
 
+- [[classes/com.example.inventory.CallTrackerAspect|com.example.inventory.CallTrackerAspect]] — defined_in, incoming
+- [[functions/com.example.inventory.CallTrackerAspect_afterFunction|com.example.inventory.CallTrackerAspect_afterFunction]] — defined_in, incoming
 - [[classes/com.example.inventory.InsufficientStockException|com.example.inventory.InsufficientStockException]] — defined_in, incoming
 - [[functions/com.example.inventory.InsufficientStockException_getItemId|com.example.inventory.InsufficientStockException_getItemId]] — defined_in, incoming
 - [[functions/com.example.inventory.InsufficientStockException_getRequested|com.example.inventory.InsufficientStockException_getRequested]] — defined_in, incoming
@@ -63,7 +65,5 @@ module com.example.inventory. Connected to InsufficientStockException, getItemId
 - [[classes/com.example.inventory.StockMovementRepository|com.example.inventory.StockMovementRepository]] — defined_in, incoming
 - [[functions/com.example.inventory.StockMovementRepository_ledgerStock|com.example.inventory.StockMovementRepository_ledgerStock]] — defined_in, incoming
 - [[classes/com.example.inventory.StockReconciliation|com.example.inventory.StockReconciliation]] — defined_in, incoming
-- [[functions/com.example.inventory.StockReconciliation_start|com.example.inventory.StockReconciliation_start]] — defined_in, incoming
-- [[functions/com.example.inventory.StockReconciliation_cancel|com.example.inventory.StockReconciliation_cancel]] — defined_in, incoming
 
-_20 further connection(s) not listed._
+_22 further connection(s) not listed._

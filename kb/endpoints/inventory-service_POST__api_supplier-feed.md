@@ -6,7 +6,7 @@ description: endpoint POST /api/supplier-feed, defined in inventory-service/src/
 resource: inventory-service/src/main/java/com/example/inventory/SupplierFeedController.java
 tags:
 - endpoint
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # POST /api/supplier-feed

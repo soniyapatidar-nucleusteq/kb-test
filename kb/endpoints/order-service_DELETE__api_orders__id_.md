@@ -6,7 +6,7 @@ description: endpoint DELETE /api/orders/{id}, defined in order-service/src/main
 resource: order-service/src/main/java/com/example/order/OrderApplication.java
 tags:
 - endpoint
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # DELETE /api/orders/{id}

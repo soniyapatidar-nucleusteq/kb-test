@@ -6,7 +6,7 @@ description: endpoint GET /api/checkout, defined in order-service/src/main/java/
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutController.java
 tags:
 - endpoint
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # GET /api/checkout

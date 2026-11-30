@@ -6,7 +6,7 @@ description: function getGaugeValue, defined in order-service/src/main/java/com/
 resource: order-service/src/main/java/com/example/order/UnifiedMetricsEndpoint.java
 tags:
 - function
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # getGaugeValue

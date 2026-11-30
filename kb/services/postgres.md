@@ -7,7 +7,7 @@ description: Postgres is the persistence layer for orgs, projects, CMG graphs an
 resource: null
 tags:
 - database
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # postgres
@@ -28,6 +28,11 @@ high in most RCA traces. Connection exhaustion is the dominant failure mode.
 2. Look for lock waits: `SELECT * FROM pg_locks WHERE NOT granted;`
 3. If exhausted, restart fastapi first (releases its pool), postgres last.
 
+## Known problems
+
+- [[incidents/unavailable|unavailable]] — Unavailable (critical, open) — caused here
+
 ## Connections
 
 - [[services/pgbouncer|pgbouncer]] — depends_on, incoming
+- [[incidents/unavailable|unavailable]] — CAUSED_BY, incoming

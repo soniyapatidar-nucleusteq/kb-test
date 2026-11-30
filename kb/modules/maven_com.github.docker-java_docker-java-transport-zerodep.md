@@ -5,7 +5,7 @@ description: module docker-java-transport-zerodep. Connected to order-service.
 resource: null
 tags:
 - module
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # docker-java-transport-zerodep

@@ -1,18 +1,19 @@
 ---
 type: Incident
 title: Pool or limit exhausted
-description: error-severity incident, open. Occurred 2026-11-23T05:23:19.649000+00:00.
+description: error-severity incident, resolved. Occurred 2026-11-23T05:23:19.649000+00:00;
+  resolved 2026-11-24T12:33:02.793415+00:00; mean time to recovery 1 min.
 resource: null
 tags:
 - incident
 - error
-- open
-timestamp: '2026-11-24T05:59:36.530459'
+- resolved
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # Pool or limit exhausted
 
-error-severity incident, open. Occurred 2026-11-23T05:23:19.649000+00:00.
+error-severity incident, resolved. Occurred 2026-11-23T05:23:19.649000+00:00; resolved 2026-11-24T12:33:02.793415+00:00; mean time to recovery 1 min.
 
 ## Connections
 

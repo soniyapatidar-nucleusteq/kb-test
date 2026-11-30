@@ -6,7 +6,7 @@ description: function lookupFailed, defined in order-service/src/main/java/com/e
 resource: order-service/src/main/java/com/example/order/checkout/PackingSlipPrinter.java
 tags:
 - function
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # lookupFailed
@@ -15,7 +15,7 @@ function lookupFailed, defined in order-service/src/main/java/com/example/order/
 
 ## Known problems
 
-- [[incidents/failure-659a285b|failure-659a285b]] — Failure (error, open, 4 occurrences) — caused here
+- [[incidents/failure-659a285b|failure-659a285b]] — Failure (error, open, 5 occurrences) — caused here
 
 ## Log lines this code writes
 

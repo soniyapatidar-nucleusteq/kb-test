@@ -6,7 +6,7 @@ description: function getReason, defined in inventory-service/src/main/java/com/
 resource: inventory-service/src/main/java/com/example/inventory/StockMovement.java
 tags:
 - function
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # getReason

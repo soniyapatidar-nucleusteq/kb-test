@@ -1,21 +1,23 @@
 ---
 type: MODULE
 title: com.example.order
-description: module com.example.order. Connected to com.example.order.checkout, OrderApplication,
-  main and 24 other(s).
+description: module com.example.order. Connected to com.example.order.checkout, CallTrackerAspect,
+  afterFunction and 26 other(s).
 resource: null
 tags:
 - module
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # com.example.order
 
-module com.example.order. Connected to com.example.order.checkout, OrderApplication, main and 24 other(s).
+module com.example.order. Connected to com.example.order.checkout, CallTrackerAspect, afterFunction and 26 other(s).
 
 ## Connections
 
 - [[modules/com.example.order.checkout|com.example.order.checkout]] — imports, outgoing
+- [[classes/com.example.order.CallTrackerAspect|com.example.order.CallTrackerAspect]] — defined_in, incoming
+- [[functions/com.example.order.CallTrackerAspect_afterFunction|com.example.order.CallTrackerAspect_afterFunction]] — defined_in, incoming
 - [[classes/com.example.order.OrderApplication|com.example.order.OrderApplication]] — defined_in, incoming
 - [[functions/com.example.order.OrderApplication_main|com.example.order.OrderApplication_main]] — defined_in, incoming
 - [[functions/com.example.order.OrderApplication_seedOrders|com.example.order.OrderApplication_seedOrders]] — defined_in, incoming

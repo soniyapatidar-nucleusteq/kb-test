@@ -5,7 +5,7 @@ description: env_var SERVER_PORT. Connected to order-service.
 resource: null
 tags:
 - env_var
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # SERVER_PORT

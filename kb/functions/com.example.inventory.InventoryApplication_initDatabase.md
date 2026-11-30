@@ -2,22 +2,22 @@
 type: FUNCTION
 title: initDatabase
 description: function initDatabase, defined in inventory-service/src/main/java/com/example/inventory/InventoryApplication.java.
-  Connected to ItemRepository, Item, StockMovementRepository and 3 other(s).
+  Connected to ItemRepository, StockMovementRepository, StockMovement and 3 other(s).
 resource: inventory-service/src/main/java/com/example/inventory/InventoryApplication.java
 tags:
 - function
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # initDatabase
 
-function initDatabase, defined in inventory-service/src/main/java/com/example/inventory/InventoryApplication.java. Connected to ItemRepository, Item, StockMovementRepository and 3 other(s).
+function initDatabase, defined in inventory-service/src/main/java/com/example/inventory/InventoryApplication.java. Connected to ItemRepository, StockMovementRepository, StockMovement and 3 other(s).
 
 ## Connections
 
 - [[classes/com.example.inventory.ItemRepository|com.example.inventory.ItemRepository]] — calls, outgoing
-- [[classes/com.example.inventory.Item|com.example.inventory.Item]] — calls, outgoing
 - [[classes/com.example.inventory.StockMovementRepository|com.example.inventory.StockMovementRepository]] — calls, outgoing
 - [[classes/com.example.inventory.StockMovement|com.example.inventory.StockMovement]] — calls, outgoing
+- [[classes/com.example.inventory.Item|com.example.inventory.Item]] — calls, outgoing
 - [[classes/com.example.inventory.InventoryApplication|com.example.inventory.InventoryApplication]] — member_of, outgoing
 - [[modules/com.example.inventory|com.example.inventory]] — defined_in, outgoing

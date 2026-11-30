@@ -1,18 +1,19 @@
 ---
 type: Incident
 title: JDBC I/O error sending to backend (Connection Failure)
-description: error-severity incident, open. Occurred 2026-11-23T05:23:36.895000+00:00.
+description: error-severity incident, resolved. Occurred 2026-11-23T05:23:36.895000+00:00;
+  resolved 2026-11-24T12:44:19.268093+00:00.
 resource: null
 tags:
 - incident
 - error
-- open
-timestamp: '2026-11-24T05:59:36.530459'
+- resolved
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # JDBC I/O error sending to backend (Connection Failure)
 
-error-severity incident, open. Occurred 2026-11-23T05:23:36.895000+00:00.
+error-severity incident, resolved. Occurred 2026-11-23T05:23:36.895000+00:00; resolved 2026-11-24T12:44:19.268093+00:00.
 
 ## Connections
 

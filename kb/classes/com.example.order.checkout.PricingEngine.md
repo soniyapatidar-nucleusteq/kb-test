@@ -2,25 +2,21 @@
 type: CLASS
 title: PricingEngine
 description: class PricingEngine, defined in order-service/src/main/java/com/example/order/checkout/PricingEngine.java.
-  Connected to order-service, CheckoutWorkflow, com.example.order.checkout and 7 other(s).
+  Connected to order-service, CheckoutWorkflow, com.example.order.checkout and 6 other(s).
 resource: order-service/src/main/java/com/example/order/checkout/PricingEngine.java
 tags:
 - class
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # PricingEngine
 
-class PricingEngine, defined in order-service/src/main/java/com/example/order/checkout/PricingEngine.java. Connected to order-service, CheckoutWorkflow, com.example.order.checkout and 7 other(s).
+class PricingEngine, defined in order-service/src/main/java/com/example/order/checkout/PricingEngine.java. Connected to order-service, CheckoutWorkflow, com.example.order.checkout and 6 other(s).
 
 ## Linked documents
 
 - [[documents/release-1-4-0|release-1-4-0]] — release_note 1.4.0, found in the text
 - [[documents/pricing-requirements-md|pricing-requirements-md]] — upload
-
-## Runbooks
-
-- [[runbooks/zz-restart-the-pricing-engine|zz-restart-the-pricing-engine]] — ZZ Restart the pricing engine
 
 ## Connections
 
@@ -31,6 +27,5 @@ class PricingEngine, defined in order-service/src/main/java/com/example/order/ch
 - [[functions/com.example.order.checkout.PricingEngine_volumeRate|com.example.order.checkout.PricingEngine_volumeRate]] — member_of, incoming
 - [[functions/com.example.order.checkout.PricingEngine_couponDiscount|com.example.order.checkout.PricingEngine_couponDiscount]] — member_of, incoming
 - [[functions/com.example.order.checkout.PricingEngine_cents|com.example.order.checkout.PricingEngine_cents]] — member_of, incoming
-- [[runbooks/zz-restart-the-pricing-engine|zz-restart-the-pricing-engine]] — COVERS, incoming
 - [[documents/pricing-requirements-md|pricing-requirements-md]] — DESCRIBES, incoming
 - [[documents/release-1-4-0|release-1-4-0]] — DESCRIBES, incoming

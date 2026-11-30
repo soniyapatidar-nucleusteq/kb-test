@@ -6,7 +6,7 @@ description: function release, defined in order-service/src/main/java/com/exampl
 resource: order-service/src/main/java/com/example/order/checkout/InventoryClient.java
 tags:
 - function
-timestamp: '2026-11-24T05:59:36.530459'
+timestamp: '2026-11-30T20:23:47.921953'
 ---
 
 # release

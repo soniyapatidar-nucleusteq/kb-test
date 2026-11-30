@@ -1,10 +1,11 @@
 # Node index
 
-OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
+OKF v0.1, generated 2026-11-30T20:23:47.921953. 307 node(s).
 
 | Node id | Document |
 |---|---|
 | `class:com.example.inventory.AlreadyRunningException` | [classes/com.example.inventory.AlreadyRunningException.md](classes/com.example.inventory.AlreadyRunningException.md) |
+| `class:com.example.inventory.CallTrackerAspect` | [classes/com.example.inventory.CallTrackerAspect.md](classes/com.example.inventory.CallTrackerAspect.md) |
 | `class:com.example.inventory.FeedResult` | [classes/com.example.inventory.FeedResult.md](classes/com.example.inventory.FeedResult.md) |
 | `class:com.example.inventory.InsufficientStockException` | [classes/com.example.inventory.InsufficientStockException.md](classes/com.example.inventory.InsufficientStockException.md) |
 | `class:com.example.inventory.InventoryApplication` | [classes/com.example.inventory.InventoryApplication.md](classes/com.example.inventory.InventoryApplication.md) |
@@ -22,6 +23,7 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `class:com.example.inventory.StockService` | [classes/com.example.inventory.StockService.md](classes/com.example.inventory.StockService.md) |
 | `class:com.example.inventory.SupplierFeedController` | [classes/com.example.inventory.SupplierFeedController.md](classes/com.example.inventory.SupplierFeedController.md) |
 | `class:com.example.inventory.SupplierFeedImporter` | [classes/com.example.inventory.SupplierFeedImporter.md](classes/com.example.inventory.SupplierFeedImporter.md) |
+| `class:com.example.order.CallTrackerAspect` | [classes/com.example.order.CallTrackerAspect.md](classes/com.example.order.CallTrackerAspect.md) |
 | `class:com.example.order.OrderApplication` | [classes/com.example.order.OrderApplication.md](classes/com.example.order.OrderApplication.md) |
 | `class:com.example.order.OrderRepository` | [classes/com.example.order.OrderRepository.md](classes/com.example.order.OrderRepository.md) |
 | `class:com.example.order.ProductOrder` | [classes/com.example.order.ProductOrder.md](classes/com.example.order.ProductOrder.md) |
@@ -99,10 +101,10 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `document:a1d60f28-aea8-46d5-bdf6-aa991016c65b` | [documents/ng-65-bug-root-cause-and-blast-radius-results-are-the-wrong.md](documents/ng-65-bug-root-cause-and-blast-radius-results-are-the-wrong.md) |
 | `document:a3876df7-a9ff-4665-b160-4aaf985fde9c` | [documents/ng-24-per-edge-weight-inspector-show-signal-source-breakdown.md](documents/ng-24-per-edge-weight-inspector-show-signal-source-breakdown.md) |
 | `document:a454af5f-3709-43b0-b67c-a31c53907a34` | [documents/ng-33-cross-tenant-namespace-isolation-integration-test.md](documents/ng-33-cross-tenant-namespace-isolation-integration-test.md) |
+| `document:aa1c21a4-7c22-4860-a219-c1d2b3885379` | [documents/restart-the-pricing-engine.md](documents/restart-the-pricing-engine.md) |
 | `document:b46bade2-d598-498e-a7c3-4893b508baa6` | [documents/ng-82-data-pipelines-judge-health-from-runs-not-log-activity.md](documents/ng-82-data-pipelines-judge-health-from-runs-not-log-activity.md) |
 | `document:b56a0510-2c27-4615-b7e6-a16e9c5b7130` | [documents/ng-96-knowledge-and-context.md](documents/ng-96-knowledge-and-context.md) |
 | `document:bea5d4e4-a8e8-42f0-93eb-caccb3385b23` | [documents/ng-91-knowledge-graph-screen-one-consistent-view-incident-co.md](documents/ng-91-knowledge-graph-screen-one-consistent-view-incident-co.md) |
-| `document:c7afb5da-acf5-45c1-b1a7-89fae30a0215` | [documents/zz-restart-the-pricing-engine.md](documents/zz-restart-the-pricing-engine.md) |
 | `document:c9c639ec-3d91-4bec-b42b-674df7d8fc40` | [documents/ng-62-bug-java-js-parsers-never-run-when-a-repo-has-a-docker.md](documents/ng-62-bug-java-js-parsers-never-run-when-a-repo-has-a-docker.md) |
 | `document:cf2d6acd-7f76-4266-8756-d1144b6c4a7a` | [documents/ng-89-collect-real-application-logs-into-the-platform.md](documents/ng-89-collect-real-application-logs-into-the-platform.md) |
 | `document:d4efcf35-48cc-4a71-9443-35a79ed99d5d` | [documents/release-1-4-0.md](documents/release-1-4-0.md) |
@@ -146,6 +148,7 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `envvar:postgres:POSTGRES_DB` | [env_vars/postgres_POSTGRES_DB.md](env_vars/postgres_POSTGRES_DB.md) |
 | `envvar:postgres:POSTGRES_PASSWORD` | [env_vars/postgres_POSTGRES_PASSWORD.md](env_vars/postgres_POSTGRES_PASSWORD.md) |
 | `envvar:postgres:POSTGRES_USER` | [env_vars/postgres_POSTGRES_USER.md](env_vars/postgres_POSTGRES_USER.md) |
+| `func:com.example.inventory.CallTrackerAspect:afterFunction` | [functions/com.example.inventory.CallTrackerAspect_afterFunction.md](functions/com.example.inventory.CallTrackerAspect_afterFunction.md) |
 | `func:com.example.inventory.InsufficientStockException:getAvailable` | [functions/com.example.inventory.InsufficientStockException_getAvailable.md](functions/com.example.inventory.InsufficientStockException_getAvailable.md) |
 | `func:com.example.inventory.InsufficientStockException:getItemId` | [functions/com.example.inventory.InsufficientStockException_getItemId.md](functions/com.example.inventory.InsufficientStockException_getItemId.md) |
 | `func:com.example.inventory.InsufficientStockException:getRequested` | [functions/com.example.inventory.InsufficientStockException_getRequested.md](functions/com.example.inventory.InsufficientStockException_getRequested.md) |
@@ -198,6 +201,7 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `func:com.example.inventory.SupplierFeedImporter:importFeed` | [functions/com.example.inventory.SupplierFeedImporter_importFeed.md](functions/com.example.inventory.SupplierFeedImporter_importFeed.md) |
 | `func:com.example.inventory.SupplierFeedImporter:lowStock` | [functions/com.example.inventory.SupplierFeedImporter_lowStock.md](functions/com.example.inventory.SupplierFeedImporter_lowStock.md) |
 | `func:com.example.inventory.SupplierFeedImporter:reject` | [functions/com.example.inventory.SupplierFeedImporter_reject.md](functions/com.example.inventory.SupplierFeedImporter_reject.md) |
+| `func:com.example.order.CallTrackerAspect:afterFunction` | [functions/com.example.order.CallTrackerAspect_afterFunction.md](functions/com.example.order.CallTrackerAspect_afterFunction.md) |
 | `func:com.example.order.OrderApplication:create` | [functions/com.example.order.OrderApplication_create.md](functions/com.example.order.OrderApplication_create.md) |
 | `func:com.example.order.OrderApplication:delete` | [functions/com.example.order.OrderApplication_delete.md](functions/com.example.order.OrderApplication_delete.md) |
 | `func:com.example.order.OrderApplication:getAll` | [functions/com.example.order.OrderApplication_getAll.md](functions/com.example.order.OrderApplication_getAll.md) |
@@ -273,6 +277,7 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `func:com.example.order.checkout.WorkflowTrace:location` | [functions/com.example.order.checkout.WorkflowTrace_location.md](functions/com.example.order.checkout.WorkflowTrace_location.md) |
 | `func:com.example.order.checkout.WorkflowTrace:order` | [functions/com.example.order.checkout.WorkflowTrace_order.md](functions/com.example.order.checkout.WorkflowTrace_order.md) |
 | `func:com.example.order.checkout.WorkflowTrace:step` | [functions/com.example.order.checkout.WorkflowTrace_step.md](functions/com.example.order.checkout.WorkflowTrace_step.md) |
+| `inc-0189ad0199314c82` | [incidents/unavailable.md](incidents/unavailable.md) |
 | `inc-1664905ac913af90` | [incidents/database-i-o-failure-during-sql-execution-i-o-error.md](incidents/database-i-o-failure-during-sql-execution-i-o-error.md) |
 | `inc-22adeaacc952648c` | [incidents/not-found.md](incidents/not-found.md) |
 | `inc-3374d46efdf1dbf2` | [incidents/slip-5-held-due-to-missing-bin-location-for-desk-lamp-data-i.md](incidents/slip-5-held-due-to-missing-bin-location-for-desk-lamp-data-i.md) |
@@ -286,6 +291,7 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `inc-8db451ef4e6467d4` | [incidents/failure-659a285b.md](incidents/failure-659a285b.md) |
 | `inc-915e7c7040c86d86` | [incidents/jdbc-i-o-error-sending-to-backend-connection-failure.md](incidents/jdbc-i-o-error-sending-to-backend-connection-failure.md) |
 | `inc-b806979b9dee3498` | [incidents/database-connection-closed-sqlexception.md](incidents/database-connection-closed-sqlexception.md) |
+| `inc-d355e2268a94593b` | [incidents/array-index-out-of-bounds-exception.md](incidents/array-index-out-of-bounds-exception.md) |
 | `inc-d5e217538e26dffa` | [incidents/psql-exception.md](incidents/psql-exception.md) |
 | `inc-e4740775174ca0c7` | [incidents/pool-or-limit-exhausted.md](incidents/pool-or-limit-exhausted.md) |
 | `module:com.example.inventory` | [modules/com.example.inventory.md](modules/com.example.inventory.md) |
@@ -293,13 +299,14 @@ OKF v0.1, generated 2026-11-24T05:59:36.530459. 300 node(s).
 | `module:com.example.order.checkout` | [modules/com.example.order.checkout.md](modules/com.example.order.checkout.md) |
 | `module:maven:com.github.docker-java:docker-java` | [modules/maven_com.github.docker-java_docker-java.md](modules/maven_com.github.docker-java_docker-java.md) |
 | `module:maven:com.github.docker-java:docker-java-transport-zerodep` | [modules/maven_com.github.docker-java_docker-java-transport-zerodep.md](modules/maven_com.github.docker-java_docker-java-transport-zerodep.md) |
+| `module:maven:com.vendor:call-tracker` | [modules/maven_com.vendor_call-tracker.md](modules/maven_com.vendor_call-tracker.md) |
 | `module:maven:javax.xml.bind:jaxb-api` | [modules/maven_javax.xml.bind_jaxb-api.md](modules/maven_javax.xml.bind_jaxb-api.md) |
 | `module:maven:org.postgresql:postgresql` | [modules/maven_org.postgresql_postgresql.md](modules/maven_org.postgresql_postgresql.md) |
 | `module:maven:org.springframework.boot:spring-boot-starter-actuator` | [modules/maven_org.springframework.boot_spring-boot-starter-actuator.md](modules/maven_org.springframework.boot_spring-boot-starter-actuator.md) |
+| `module:maven:org.springframework.boot:spring-boot-starter-aop` | [modules/maven_org.springframework.boot_spring-boot-starter-aop.md](modules/maven_org.springframework.boot_spring-boot-starter-aop.md) |
 | `module:maven:org.springframework.boot:spring-boot-starter-data-jpa` | [modules/maven_org.springframework.boot_spring-boot-starter-data-jpa.md](modules/maven_org.springframework.boot_spring-boot-starter-data-jpa.md) |
 | `module:maven:org.springframework.boot:spring-boot-starter-web` | [modules/maven_org.springframework.boot_spring-boot-starter-web.md](modules/maven_org.springframework.boot_spring-boot-starter-web.md) |
-| `runbook:link:029a0cbe5ca9cab2` | [runbooks/zz-order-service-recovery.md](runbooks/zz-order-service-recovery.md) |
-| `runbook:upload:db6441f30b7bc2cc` | [runbooks/zz-restart-the-pricing-engine.md](runbooks/zz-restart-the-pricing-engine.md) |
+| `runbook:upload:f134a8e4d325ef87` | [runbooks/restart-the-pricing-engine.md](runbooks/restart-the-pricing-engine.md) |
 | `service:inventory-service` | [services/inventory-service.md](services/inventory-service.md) |
 | `service:order-service` | [services/order-service.md](services/order-service.md) |
 | `service:pgbouncer` | [services/pgbouncer.md](services/pgbouncer.md) |
