@@ -6,7 +6,7 @@ description: function getStatus, defined in shipping-service/src/main/java/com/e
 resource: shipping-service/src/main/java/com/example/shipping/Shipment.java
 tags:
 - function
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # getStatus

@@ -9,7 +9,7 @@ resource: null
 tags:
 - document
 - jira
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # NG-91: Knowledge graph screen: one consistent view, incident code links and zoom

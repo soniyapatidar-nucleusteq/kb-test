@@ -6,7 +6,7 @@ description: class Quote, defined in order-service/src/main/java/com/example/ord
 resource: order-service/src/main/java/com/example/order/checkout/PricingEngine.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # Quote

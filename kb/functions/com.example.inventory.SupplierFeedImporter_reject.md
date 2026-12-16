@@ -6,7 +6,7 @@ description: function reject, defined in inventory-service/src/main/java/com/exa
 resource: inventory-service/src/main/java/com/example/inventory/SupplierFeedImporter.java
 tags:
 - function
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # reject

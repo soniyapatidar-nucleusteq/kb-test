@@ -9,7 +9,7 @@ resource: null
 tags:
 - document
 - jira
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # NG-95: v4 of the onboarding and KPI wireframes and doc: review feedback and achievable KPIs

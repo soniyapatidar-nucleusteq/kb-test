@@ -6,7 +6,7 @@ description: class CustomerTraffic, defined in loadgenerator/src/main/java/com/e
 resource: loadgenerator/src/main/java/com/example/loadgen/CustomerTraffic.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # CustomerTraffic

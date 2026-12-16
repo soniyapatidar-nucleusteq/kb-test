@@ -6,7 +6,7 @@ description: class LoadGeneratorApplication, defined in loadgenerator/src/main/j
 resource: loadgenerator/src/main/java/com/example/loadgen/LoadGeneratorApplication.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # LoadGeneratorApplication

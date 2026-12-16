@@ -6,7 +6,7 @@ description: function setCheckoutId, defined in order-service/src/main/java/com/
 resource: order-service/src/main/java/com/example/order/ProductOrder.java
 tags:
 - function
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # setCheckoutId

@@ -6,7 +6,7 @@ description: module spring-boot-starter-actuator. Connected to order-service, pa
 resource: null
 tags:
 - module
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # spring-boot-starter-actuator

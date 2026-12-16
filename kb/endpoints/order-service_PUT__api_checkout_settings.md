@@ -6,7 +6,7 @@ description: endpoint PUT /api/checkout/settings, defined in order-service/src/m
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutController.java
 tags:
 - endpoint
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # PUT /api/checkout/settings

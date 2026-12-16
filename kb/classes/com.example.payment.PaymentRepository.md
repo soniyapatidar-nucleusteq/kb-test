@@ -6,7 +6,7 @@ description: class PaymentRepository, defined in payment-service/src/main/java/c
 resource: payment-service/src/main/java/com/example/payment/PaymentRepository.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # PaymentRepository

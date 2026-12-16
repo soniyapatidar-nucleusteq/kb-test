@@ -6,7 +6,7 @@ description: endpoint GET /api/traffic, defined in loadgenerator/src/main/java/c
 resource: loadgenerator/src/main/java/com/example/loadgen/TrafficController.java
 tags:
 - endpoint
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # GET /api/traffic

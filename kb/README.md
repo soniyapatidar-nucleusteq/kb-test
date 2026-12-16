@@ -1,6 +1,6 @@
 # OKF Bundle — Operational Knowledge Files
 
-OKF v0.1. Generated 2026-12-16T08:23:05.654840 for project `95120843-ced5-4d3e-88bf-c8ff1116f410`.
+OKF v0.1. Generated 2026-12-16T08:23:05.800099 for project `95120843-ced5-4d3e-88bf-c8ff1116f410`.
 
 One markdown file per node of an application knowledge graph. Every file
 opens with YAML front-matter carrying the same six fields:

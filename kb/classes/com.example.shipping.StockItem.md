@@ -6,7 +6,7 @@ description: class StockItem, defined in shipping-service/src/main/java/com/exam
 resource: shipping-service/src/main/java/com/example/shipping/InventoryClient.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # StockItem

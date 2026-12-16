@@ -6,7 +6,7 @@ description: class ShippingService, defined in shipping-service/src/main/java/co
 resource: shipping-service/src/main/java/com/example/shipping/ShippingService.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # ShippingService

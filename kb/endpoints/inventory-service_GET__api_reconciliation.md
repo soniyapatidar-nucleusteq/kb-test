@@ -6,7 +6,7 @@ description: endpoint GET /api/reconciliation, defined in inventory-service/src/
 resource: inventory-service/src/main/java/com/example/inventory/ReconciliationController.java
 tags:
 - endpoint
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # GET /api/reconciliation

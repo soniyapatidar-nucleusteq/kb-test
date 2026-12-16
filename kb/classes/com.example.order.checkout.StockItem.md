@@ -6,7 +6,7 @@ description: class StockItem, defined in order-service/src/main/java/com/example
 resource: order-service/src/main/java/com/example/order/checkout/InventoryClient.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # StockItem

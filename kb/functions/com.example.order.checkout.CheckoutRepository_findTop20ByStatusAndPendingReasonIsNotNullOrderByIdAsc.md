@@ -7,7 +7,7 @@ description: function findTop20ByStatusAndPendingReasonIsNotNullOrderByIdAsc, de
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutRepository.java
 tags:
 - function
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # findTop20ByStatusAndPendingReasonIsNotNullOrderByIdAsc

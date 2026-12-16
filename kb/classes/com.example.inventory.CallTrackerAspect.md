@@ -6,7 +6,7 @@ description: class CallTrackerAspect, defined in inventory-service/src/main/java
 resource: inventory-service/src/main/java/com/example/inventory/CallTrackerAspect.java
 tags:
 - class
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # CallTrackerAspect

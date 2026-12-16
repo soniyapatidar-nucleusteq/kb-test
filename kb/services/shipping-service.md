@@ -6,7 +6,7 @@ description: service shipping-service. Connected to inventory-service, GET /api/
 resource: null
 tags:
 - service
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # shipping-service

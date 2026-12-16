@@ -6,7 +6,7 @@ description: endpoint POST /api/stock/{id}/reserve, defined in inventory-service
 resource: inventory-service/src/main/java/com/example/inventory/StockController.java
 tags:
 - endpoint
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # POST /api/stock/{id}/reserve

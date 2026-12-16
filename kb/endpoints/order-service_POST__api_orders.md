@@ -6,7 +6,7 @@ description: endpoint POST /api/orders, defined in order-service/src/main/java/c
 resource: order-service/src/main/java/com/example/order/OrderApplication.java
 tags:
 - endpoint
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # POST /api/orders

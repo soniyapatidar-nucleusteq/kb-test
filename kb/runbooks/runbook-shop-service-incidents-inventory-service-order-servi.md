@@ -7,7 +7,7 @@ description: 'This runbook is for on-call engineers handling incidents in the sh
 resource: null
 tags:
 - runbook
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # Runbook: Shop service incidents (inventory-service, order-service)

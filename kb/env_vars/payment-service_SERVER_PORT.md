@@ -5,7 +5,7 @@ description: env_var SERVER_PORT. Connected to payment-service.
 resource: null
 tags:
 - env_var
-timestamp: '2026-12-16T08:23:05.654840'
+timestamp: '2026-12-16T08:23:05.800099'
 ---
 
 # SERVER_PORT
