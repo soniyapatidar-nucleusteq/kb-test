@@ -9,7 +9,7 @@ resource: null
 tags:
 - document
 - jira
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # NG-29: OpenTelemetry span-to-Kafka bridge — auto-feed OTel traces into weight engine

@@ -6,7 +6,7 @@ description: class OrderRepository, defined in order-service/src/main/java/com/e
 resource: order-service/src/main/java/com/example/order/OrderRepository.java
 tags:
 - class
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # OrderRepository
@@ -26,4 +26,4 @@ class OrderRepository, defined in order-service/src/main/java/com/example/order/
 - [[modules/com.example.order|com.example.order]] — defined_in, outgoing
 - [[functions/com.example.order.OrderRepository_findByCheckoutIdOrderById|com.example.order.OrderRepository_findByCheckoutIdOrderById]] — member_of, incoming
 - [[classes/com.example.order.checkout.CheckoutWorkflow|com.example.order.checkout.CheckoutWorkflow]] — uses, incoming
-- [[functions/com.example.order.checkout.CheckoutWorkflow_run|com.example.order.checkout.CheckoutWorkflow_run]] — calls, incoming
+- [[functions/com.example.order.checkout.CheckoutWorkflow_process|com.example.order.checkout.CheckoutWorkflow_process]] — calls, incoming

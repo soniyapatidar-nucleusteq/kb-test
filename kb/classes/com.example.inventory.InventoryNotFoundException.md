@@ -6,7 +6,7 @@ description: class InventoryNotFoundException, defined in inventory-service/src/
 resource: inventory-service/src/main/java/com/example/inventory/InventoryNotFoundException.java
 tags:
 - class
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # InventoryNotFoundException

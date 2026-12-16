@@ -2,16 +2,16 @@
 type: MODULE
 title: com.example.order
 description: module com.example.order. Connected to com.example.order.checkout, CallTrackerAspect,
-  afterFunction and 26 other(s).
+  afterFunction and 28 other(s).
 resource: null
 tags:
 - module
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # com.example.order
 
-module com.example.order. Connected to com.example.order.checkout, CallTrackerAspect, afterFunction and 26 other(s).
+module com.example.order. Connected to com.example.order.checkout, CallTrackerAspect, afterFunction and 28 other(s).
 
 ## Connections
 
@@ -40,6 +40,8 @@ module com.example.order. Connected to com.example.order.checkout, CallTrackerAs
 - [[functions/com.example.order.ProductOrder_setCheckoutId|com.example.order.ProductOrder_setCheckoutId]] — defined_in, incoming
 - [[functions/com.example.order.ProductOrder_getItemId|com.example.order.ProductOrder_getItemId]] — defined_in, incoming
 - [[functions/com.example.order.ProductOrder_setItemId|com.example.order.ProductOrder_setItemId]] — defined_in, incoming
+- [[classes/com.example.order.StuckRequestDetection|com.example.order.StuckRequestDetection]] — defined_in, incoming
+- [[functions/com.example.order.StuckRequestDetection_stuckThreadDetectionValve|com.example.order.StuckRequestDetection_stuckThreadDetectionValve]] — defined_in, incoming
 - [[classes/com.example.order.UnifiedMetricsEndpoint|com.example.order.UnifiedMetricsEndpoint]] — defined_in, incoming
 - [[functions/com.example.order.UnifiedMetricsEndpoint_getUnifiedMetrics|com.example.order.UnifiedMetricsEndpoint_getUnifiedMetrics]] — defined_in, incoming
 - [[functions/com.example.order.UnifiedMetricsEndpoint_getGaugeValue|com.example.order.UnifiedMetricsEndpoint_getGaugeValue]] — defined_in, incoming

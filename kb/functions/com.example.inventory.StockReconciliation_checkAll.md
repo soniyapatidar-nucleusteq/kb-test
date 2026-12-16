@@ -2,16 +2,16 @@
 type: FUNCTION
 title: checkAll
 description: function checkAll, defined in inventory-service/src/main/java/com/example/inventory/StockReconciliation.java.
-  Connected to coordinate, getQuantity, getId and 7 other(s).
+  Connected to coordinate, getId, ledgerStock and 7 other(s).
 resource: inventory-service/src/main/java/com/example/inventory/StockReconciliation.java
 tags:
 - function
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # checkAll
 
-function checkAll, defined in inventory-service/src/main/java/com/example/inventory/StockReconciliation.java. Connected to coordinate, getQuantity, getId and 7 other(s).
+function checkAll, defined in inventory-service/src/main/java/com/example/inventory/StockReconciliation.java. Connected to coordinate, getId, ledgerStock and 7 other(s).
 
 ## Known problems
 
@@ -27,11 +27,11 @@ function checkAll, defined in inventory-service/src/main/java/com/example/invent
 ## Connections
 
 - [[functions/com.example.inventory.StockReconciliation_coordinate|com.example.inventory.StockReconciliation_coordinate]] — calls, incoming
-- [[functions/com.example.inventory.Item_getQuantity|com.example.inventory.Item_getQuantity]] — calls, outgoing
 - [[functions/com.example.inventory.Item_getId|com.example.inventory.Item_getId]] — calls, outgoing
+- [[functions/com.example.inventory.StockMovementRepository_ledgerStock|com.example.inventory.StockMovementRepository_ledgerStock]] — calls, outgoing
+- [[functions/com.example.inventory.Item_getQuantity|com.example.inventory.Item_getQuantity]] — calls, outgoing
 - [[functions/com.example.inventory.Item_getName|com.example.inventory.Item_getName]] — calls, outgoing
 - [[classes/com.example.inventory.ItemRepository|com.example.inventory.ItemRepository]] — calls, outgoing
-- [[functions/com.example.inventory.StockMovementRepository_ledgerStock|com.example.inventory.StockMovementRepository_ledgerStock]] — calls, outgoing
 - [[classes/com.example.inventory.StockReconciliation|com.example.inventory.StockReconciliation]] — member_of, outgoing
 - [[modules/com.example.inventory|com.example.inventory]] — defined_in, outgoing
 - [[incidents/failure|failure]] — CAUSED_BY, incoming

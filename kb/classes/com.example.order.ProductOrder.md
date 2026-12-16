@@ -6,7 +6,7 @@ description: class ProductOrder, defined in order-service/src/main/java/com/exam
 resource: order-service/src/main/java/com/example/order/ProductOrder.java
 tags:
 - class
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # ProductOrder
@@ -31,4 +31,4 @@ class ProductOrder, defined in order-service/src/main/java/com/example/order/Pro
 - [[functions/com.example.order.ProductOrder_setCheckoutId|com.example.order.ProductOrder_setCheckoutId]] — member_of, incoming
 - [[functions/com.example.order.ProductOrder_getItemId|com.example.order.ProductOrder_getItemId]] — member_of, incoming
 - [[functions/com.example.order.ProductOrder_setItemId|com.example.order.ProductOrder_setItemId]] — member_of, incoming
-- [[functions/com.example.order.checkout.CheckoutWorkflow_run|com.example.order.checkout.CheckoutWorkflow_run]] — calls, incoming
+- [[functions/com.example.order.checkout.CheckoutWorkflow_process|com.example.order.checkout.CheckoutWorkflow_process]] — calls, incoming

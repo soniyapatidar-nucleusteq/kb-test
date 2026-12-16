@@ -6,7 +6,7 @@ description: function failed, defined in order-service/src/main/java/com/example
 resource: order-service/src/main/java/com/example/order/checkout/CheckoutController.java
 tags:
 - function
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # failed
@@ -15,7 +15,7 @@ function failed, defined in order-service/src/main/java/com/example/order/checko
 
 ## Log lines this code writes
 
-- ERROR `{} {} failed` (line 73)
+- ERROR `{} {} failed` (line 103)
 
 ## Connections
 

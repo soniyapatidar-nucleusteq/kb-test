@@ -1,6 +1,6 @@
 # OKF Bundle — Operational Knowledge Files
 
-OKF v0.1. Generated 2026-11-30T20:23:47.921953 for project `95120843-ced5-4d3e-88bf-c8ff1116f410`.
+OKF v0.1. Generated 2026-12-16T08:23:05.654840 for project `95120843-ced5-4d3e-88bf-c8ff1116f410`.
 
 One markdown file per node of an application knowledge graph. Every file
 opens with YAML front-matter carrying the same six fields:
@@ -28,6 +28,6 @@ Plain UTF-8 markdown in a plain directory. No SDK, no database, no API:
 
 ## Contents
 
-- 307 node document(s)
+- 501 node document(s)
 - 1 carrying curated runbook prose
 - 1 under `nodes/` (node id prefix has no dedicated directory)

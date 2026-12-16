@@ -6,7 +6,7 @@ description: class StockMovementRepository, defined in inventory-service/src/mai
 resource: inventory-service/src/main/java/com/example/inventory/StockMovementRepository.java
 tags:
 - class
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # StockMovementRepository

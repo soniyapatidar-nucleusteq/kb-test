@@ -5,7 +5,7 @@ description: container pgbouncer container. Connected to pgbouncer.
 resource: null
 tags:
 - container
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # pgbouncer container

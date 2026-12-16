@@ -6,7 +6,7 @@ description: endpoint GET /api/items, defined in inventory-service/src/main/java
 resource: inventory-service/src/main/java/com/example/inventory/InventoryApplication.java
 tags:
 - endpoint
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # GET /api/items

@@ -7,7 +7,7 @@ tags:
 - document
 - upload
 - md
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # pricing-requirements.md
@@ -54,8 +54,6 @@ document.
 ## Connections
 
 - [[classes/com.example.order.checkout.CheckoutController|com.example.order.checkout.CheckoutController]] — DESCRIBES, outgoing
-- [[classes/com.example.order.checkout.InventoryClient|com.example.order.checkout.InventoryClient]] — DESCRIBES, outgoing
-- [[classes/com.example.order.checkout.InventoryUnavailableException|com.example.order.checkout.InventoryUnavailableException]] — DESCRIBES, outgoing
 - [[classes/com.example.order.checkout.InvoiceCheck|com.example.order.checkout.InvoiceCheck]] — DESCRIBES, outgoing
 - [[classes/com.example.order.checkout.PricingEngine|com.example.order.checkout.PricingEngine]] — DESCRIBES, outgoing
 - [[functions/com.example.order.checkout.InvoiceCheck_invoiceTotal|com.example.order.checkout.InvoiceCheck_invoiceTotal]] — DESCRIBES, outgoing

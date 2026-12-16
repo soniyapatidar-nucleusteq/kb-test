@@ -1,17 +1,20 @@
 ---
 type: MODULE
 title: spring-boot-starter-actuator
-description: module spring-boot-starter-actuator. Connected to order-service.
+description: module spring-boot-starter-actuator. Connected to order-service, payment-service,
+  shipping-service.
 resource: null
 tags:
 - module
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # spring-boot-starter-actuator
 
-module spring-boot-starter-actuator. Connected to order-service.
+module spring-boot-starter-actuator. Connected to order-service, payment-service, shipping-service.
 
 ## Connections
 
 - [[services/order-service|order-service]] — imports, incoming
+- [[services/payment-service|payment-service]] — imports, incoming
+- [[services/shipping-service|shipping-service]] — imports, incoming

@@ -2,20 +2,20 @@
 type: FUNCTION
 title: getOne
 description: function getOne, defined in order-service/src/main/java/com/example/order/OrderApplication.java.
-  Connected to GET /api/orders/{id}, OrderRepository, OrderApplication and 1 other(s).
+  Connected to OrderRepository, OrderApplication, com.example.order and 1 other(s).
 resource: order-service/src/main/java/com/example/order/OrderApplication.java
 tags:
 - function
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # getOne
 
-function getOne, defined in order-service/src/main/java/com/example/order/OrderApplication.java. Connected to GET /api/orders/{id}, OrderRepository, OrderApplication and 1 other(s).
+function getOne, defined in order-service/src/main/java/com/example/order/OrderApplication.java. Connected to OrderRepository, OrderApplication, com.example.order and 1 other(s).
 
 ## Connections
 
-- [[endpoints/order-service_GET__api_orders__id_|order-service_GET__api_orders__id_]] — routes_to, incoming
 - [[classes/com.example.order.OrderRepository|com.example.order.OrderRepository]] — calls, outgoing
 - [[classes/com.example.order.OrderApplication|com.example.order.OrderApplication]] — member_of, outgoing
 - [[modules/com.example.order|com.example.order]] — defined_in, outgoing
+- [[endpoints/order-service_GET__api_orders__id_|order-service_GET__api_orders__id_]] — routes_to, incoming

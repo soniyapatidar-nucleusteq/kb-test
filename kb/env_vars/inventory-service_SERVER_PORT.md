@@ -5,7 +5,7 @@ description: env_var SERVER_PORT. Connected to inventory-service.
 resource: null
 tags:
 - env_var
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # SERVER_PORT

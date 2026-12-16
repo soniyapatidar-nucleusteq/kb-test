@@ -1,0 +1,19 @@
+---
+type: FUNCTION
+title: getPendingReason
+description: function getPendingReason, defined in order-service/src/main/java/com/example/order/checkout/Checkout.java.
+  Connected to Checkout, com.example.order.checkout.
+resource: order-service/src/main/java/com/example/order/checkout/Checkout.java
+tags:
+- function
+timestamp: '2026-12-16T08:23:05.654840'
+---
+
+# getPendingReason
+
+function getPendingReason, defined in order-service/src/main/java/com/example/order/checkout/Checkout.java. Connected to Checkout, com.example.order.checkout.
+
+## Connections
+
+- [[classes/com.example.order.checkout.Checkout|com.example.order.checkout.Checkout]] — member_of, outgoing
+- [[modules/com.example.order.checkout|com.example.order.checkout]] — defined_in, outgoing

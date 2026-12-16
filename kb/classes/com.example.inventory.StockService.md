@@ -2,16 +2,16 @@
 type: CLASS
 title: StockService
 description: class StockService, defined in inventory-service/src/main/java/com/example/inventory/StockService.java.
-  Connected to inventory-service, StockController, ItemRepository and 6 other(s).
+  Connected to inventory-service, StockController, StockMovementRepository and 6 other(s).
 resource: inventory-service/src/main/java/com/example/inventory/StockService.java
 tags:
 - class
-timestamp: '2026-11-30T20:23:47.921953'
+timestamp: '2026-12-16T08:23:05.654840'
 ---
 
 # StockService
 
-class StockService, defined in inventory-service/src/main/java/com/example/inventory/StockService.java. Connected to inventory-service, StockController, ItemRepository and 6 other(s).
+class StockService, defined in inventory-service/src/main/java/com/example/inventory/StockService.java. Connected to inventory-service, StockController, StockMovementRepository and 6 other(s).
 
 ## Linked documents
 
@@ -21,8 +21,8 @@ class StockService, defined in inventory-service/src/main/java/com/example/inven
 
 - [[services/inventory-service|inventory-service]] — depends_on, incoming
 - [[classes/com.example.inventory.StockController|com.example.inventory.StockController]] — uses, incoming
-- [[classes/com.example.inventory.ItemRepository|com.example.inventory.ItemRepository]] — uses, outgoing
 - [[classes/com.example.inventory.StockMovementRepository|com.example.inventory.StockMovementRepository]] — uses, outgoing
+- [[classes/com.example.inventory.ItemRepository|com.example.inventory.ItemRepository]] — uses, outgoing
 - [[modules/com.example.inventory|com.example.inventory]] — defined_in, outgoing
 - [[functions/com.example.inventory.StockService_reserve|com.example.inventory.StockService_reserve]] — member_of, incoming
 - [[functions/com.example.inventory.StockService_release|com.example.inventory.StockService_release]] — member_of, incoming
